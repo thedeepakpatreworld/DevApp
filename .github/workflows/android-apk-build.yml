@@ -24,7 +24,7 @@ jobs:
 
       - name: Set up Android SDK
         run: |
-          set -euxo pipefail
+          set -eux
           echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
           echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT" >> "$GITHUB_ENV"
           test -x "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
